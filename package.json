@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.18.2"},"description":"Spin To Win - Real Money (RM 1 spin, win RM 10-50, withdraw from RM 10) - Node.js server","main":"server.js","name":"spin-to-win-real","scripts":{"start":"node server.js"},"version":"2.0.0"}
